@@ -19,6 +19,10 @@ It was inspired by a real windowsill, and every object is modelled on the photog
 
 The animation is a small preview. [Download the full film](Winter-Camera-Drift.mp4?raw=true) (20 seconds, 9 MB).
 
+Each object in the photograph was modelled one by one with AI assistance and then put together to build the full scene.
+
+<img src="docs/objects.png" alt="The 14 objects in the scene, each on its own: Santa on his chimney, a potted plant, a paper angel, a green and a cream paper tree, a crocheted coaster, a sled, a house, Mary, the baby in a manger, Joseph, a donkey, the frosted window and the marble sill." width="800">
+
 ## What you can do
 
 Run `npm ci` once first (needs [Node.js](https://nodejs.org) 20 or newer). Then:
