@@ -1,0 +1,19 @@
+{
+  "name": "winter-diorama",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "node web/build.js",
+    "test": "node scene/check.js",
+    "video": "node video/render.js",
+    "video:preview": "node video/render.js --seconds 3 --fps 8 --size 540 --out Preview.mp4"
+  },
+  "dependencies": {
+    "three": "0.188.0",
+    "webgpu": "0.6.2"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.10"
+  }
+}

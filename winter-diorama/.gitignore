@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Build output (npm run build)
+Winter-Diorama.html
+
+# Video renders (npm run video*); partial files from interrupted renders
+*.mp4
+
+# Logs and debug output
+*.log
+npm-debug.log*
+
+# Environment
+.env
+.env.*
+
+# Editors and OS
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*~
+
+# The published render is committed; other takes stay local.
+!Winter-Camera-Drift.mp4

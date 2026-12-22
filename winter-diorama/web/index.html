@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1,viewport-fit=cover"
+    />
+    <title>Christmas at the window</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        color-scheme: dark;
+        background: #0b0f18;
+      }
+      body {
+        margin: 0;
+        overflow: hidden;
+        font:
+          14px system-ui,
+          sans-serif;
+        color: #ebe8e3;
+        background: radial-gradient(
+          ellipse at 47% 42%,
+          #323f56 0%,
+          #1a2639 42%,
+          #0d1421 77%,
+          #080d16 100%
+        );
+        height: 100dvh;
+      }
+      canvas {
+        display: block;
+        width: 100%;
+        height: 100%;
+        cursor: grab;
+        touch-action: none;
+        outline-offset: -3px;
+      }
+      canvas:active {
+        cursor: grabbing;
+      }
+      #cover {
+        position: fixed;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        pointer-events: none;
+      }
+      #status {
+        position: fixed;
+        left: 0;
+        bottom: max(28px, env(safe-area-inset-bottom));
+        width: 100%;
+        text-align: center;
+        pointer-events: none;
+      }
+      #status[hidden] {
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+    <canvas
+      id="display"
+      tabindex="0"
+      aria-label="Christmas diorama. Drag or use arrow keys to rotate. Double-click or press Home to reset."
+    ></canvas>
+    <img
+      id="cover"
+      alt="Santa, a potted plant with an angel, a nativity sled and two paper firs at a frosted window."
+      src="COVER_WEBP"
+    />
+    <div id="status" role="status">Preparing the scene…</div>
+    <script>
+      /*INLINE*/
+    </script>
+  </body>
+</html>
