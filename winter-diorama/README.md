@@ -19,6 +19,15 @@ It was inspired by a real windowsill, and every object is modelled on the photog
 
 The animation is a small preview. [Download the full film](Winter-Camera-Drift.mp4?raw=true) (20 seconds, 9 MB).
 
+## What you can do
+
+Run `npm ci` once first (needs [Node.js](https://nodejs.org) 20 or newer). Then:
+
+- **Build the web page:** `npm run build`, then open `Winter-Diorama.html` in a browser with WebGPU, such as Chrome
+- **Make the film:** `npm run video` (needs [FFmpeg](https://ffmpeg.org))
+- **Make a quick 3-second draft of the film:** `npm run video:preview` (needs FFmpeg)
+- **Update the animation above from the film:** `npm run video:webp` (needs FFmpeg and [uv](https://docs.astral.sh/uv/))
+
 ## How the code is organised
 
 The scene is built with [Three.js](https://threejs.org) and split into three folders:
@@ -26,7 +35,7 @@ The scene is built with [Three.js](https://threejs.org) and split into three fol
 | Folder | What's inside | What it makes |
 | --- | --- | --- |
 | `scene/` | The windowsill itself: every object, the lighting and the snow. The other two folders share it. | |
-| `web/` | A web page where you can drag to look around the scene. | `Winter-Diorama.html`, with `npm run build` |
-| `video/` | The camera move that circles the scene, and the code that turns it into a film. | `Winter-Camera-Drift.mp4`, with `npm run video` |
+| `web/` | A web page where you can drag to look around the scene. | `Winter-Diorama.html` |
+| `video/` | The camera move that circles the scene, and the code that turns it into a film. | `Winter-Camera-Drift.mp4` |
 
 Working on the code? The technical notes are in [AGENTS.md](AGENTS.md).
