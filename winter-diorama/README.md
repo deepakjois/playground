@@ -6,13 +6,18 @@ The scene was inspired by a real windowsill. Every object in it is modelled on t
 
 ## Before and after
 
-**Before:** the photograph
+<table>
+  <tr>
+    <th>Before: the photograph</th>
+    <th>After: the 3D scene</th>
+  </tr>
+  <tr>
+    <td><img src="docs/reference-photo.jpg" alt="The original windowsill: a brick Santa on a chimney, a potted plant with a paper angel, a wooden nativity sled on a crocheted mat, and a dark and a cream paper tree on a marble sill in front of a frosted window." width="400"></td>
+    <td><a href="Winter-Camera-Drift.mp4?raw=true"><img src="docs/film-preview.webp" alt="The same windowsill as a 3D scene at night, with snow falling outside the window. The camera circles it once." width="400"></a></td>
+  </tr>
+</table>
 
-<img src="docs/reference-photo.jpg" alt="The original windowsill: a brick Santa on a chimney, a potted plant with a paper angel, a wooden nativity sled on a crocheted mat, and a dark and a cream paper tree on a marble sill in front of a frosted window." width="480">
-
-**After:** the 3D scene, filmed in a full circle
-
-[Download the film](Winter-Camera-Drift.mp4?raw=true) (MP4, 20 s, 9 MB)
+The animation is a small preview. [Download the full film](Winter-Camera-Drift.mp4?raw=true) (MP4, 20 s, 1080 × 1080, 9 MB).
 
 ## How it is organised
 
@@ -64,6 +69,7 @@ npm run video -- --seconds 20 --fps 30 --size 1440 --crf 18 --out Longer.mp4
 - **Browser stand-ins** — Three is written for browsers. `video/gpu.js` provides the few browser globals that Three expects: empty classes for its `instanceof` checks, `requestAnimationFrame`, and a canvas whose WebGPU context draws into a texture that is read back after each frame.
 - **Camera** — Edit `frameCamera` in `video/shot.js`. The turn eases in and out over the middle 84% of the film, and the zoom-in (`zoomIn`, 10%) fades in over the first quarter and out over the last. Zooming in further would crop the ornaments at some angles; at the diagonals the 10% already trims the corners of the slab. The camera samples the whole move from start to end whatever the frame rate, and the snow advances to the exact time `i / fps`. From behind, the pane is a flat surface in the average colour of the night sky painted on its room side.
 - **Quality** — Videos are encoded at CRF 20 by default (about 9 MB for the 20 s film). Use `--crf 15` for near-lossless quality or `--crf 23` for a smaller file. Lower numbers mean higher quality.
+- **README preview** — GitHub does not play videos stored in a repository, so the README shows a looping animated WebP made from the film. After a new render, run `npm run video:webp` to update it. It needs [`uv`](https://docs.astral.sh/uv/), which fetches Pillow for the script. The preview is always made from `Winter-Camera-Drift.mp4`; use `-- --film Other.mp4` for another take.
 - **Interruptions** — Frames are not cached, so an interrupted render starts over. The partial movie is never left under the final name.
 
 ## The scene

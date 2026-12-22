@@ -7,7 +7,8 @@
     "build": "node web/build.js",
     "test": "node scene/check.js",
     "video": "node video/render.js",
-    "video:preview": "node video/render.js --seconds 3 --fps 8 --size 540 --out Preview.mp4"
+    "video:preview": "node video/render.js --seconds 3 --fps 8 --size 540 --out Preview.mp4",
+    "video:webp": "uv run video/webp.py"
   },
   "dependencies": {
     "three": "0.188.0",
