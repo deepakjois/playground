@@ -1,6 +1,6 @@
 # Playground
 
-Small experiments. Each folder is self-contained, with its own README and dependencies.
+Small experiments. Each folder is self-contained, with its own README.
 
 | Project | What it is |
 | --- | --- |
