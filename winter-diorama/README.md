@@ -12,7 +12,7 @@ The scene was inspired by a real windowsill. Every object in it is modelled on t
 
 **After:** the 3D scene, filmed in a full circle
 
-[Watch the film (20 s, 9 MB)](Winter-Camera-Drift.mp4)
+[Download the film](Winter-Camera-Drift.mp4?raw=true) (MP4, 20 s, 9 MB)
 
 ## How it is organised
 
